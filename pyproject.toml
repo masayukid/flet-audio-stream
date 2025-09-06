@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flet-audio-stream"
+version = "0.1.0"
+description = "AudioStream control for Flet"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "masayukid" }
+]
+dependencies = [
+    "flet>=0.25.2,<=0.28.3",
+]
+
+[project.urls]
+Homepage = "https://github.com/masayukid/flet-audio-stream"
+Repository = "https://github.com/masayukid/flet-audio-stream"
+Issues = "https://github.com/masayukid/flet-audio-stream/issues"
+
+[tool.setuptools.package-data]
+"flutter.flet_audio_stream" = ["**/*"]
+
+[tool.setuptools]
+license-files = ["LICENSE"]
